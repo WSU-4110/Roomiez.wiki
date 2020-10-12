@@ -10,3 +10,4 @@
 ## Meeting Minutes
 * [9/27](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-9-27-2020)
 * [10/5](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-10-5-2020)
+* [10/12](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-10-12-2020)
