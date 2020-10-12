@@ -6,9 +6,9 @@ Stories to be completed during Sprint 1:
 
 * Roomiez UI for potential matches - KM - 3
 * Roomiez UI for search by location - KM - 2
-* Roomiez UI for search by online - 2
-* Roomiez UI for search by recommended - 2
-* Roomiez UI for search by new - 2
+* Roomiez UI for search by online - KM, AY, MU 2
+* Roomiez UI for search by recommended - KM, AY, MU 2
+* Roomiez UI for search by new - KM, AY, MU 2
 
 * Roomiez UI for main page - KM - 5
 * Roomiez UI for Log in - KM - 3
