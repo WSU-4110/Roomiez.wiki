@@ -2,7 +2,7 @@ The primary goal for this sprint is to connect posts from the website to a datab
 
 The second sprint will introduce Java coding to make the website fully functional. 
 
-Stories to be completed during Sprint 1:
+Stories to be completed during Sprint 2:
 
 * User Registration Page - KM  5
 * User Login Page - KM  3
