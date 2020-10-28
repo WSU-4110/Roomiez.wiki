@@ -12,6 +12,8 @@
 * [9/27](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-9-27-2020)
 * [10/5](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-10-5-2020)
 * [10/12](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-10-12-2020)
+* [10/27](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-10-27-2020)
+
 
 ## Gantt Chart
 * [Gantt Chart](https://drive.google.com/file/d/128LrWe33VTZ-WPZ24d9tPXWMS_l_ko8G/view?usp=sharing)
