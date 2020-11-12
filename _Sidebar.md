@@ -17,6 +17,10 @@
 * [10/27](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-10-27-2020)
 * [11/10](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-11-10-2020)
 
+
+## Bug Fixes
+* [List of Bugs]
+
 ## Gantt Chart
 * [Gantt Chart](https://drive.google.com/file/d/128LrWe33VTZ-WPZ24d9tPXWMS_l_ko8G/view?usp=sharing)
 
