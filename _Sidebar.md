@@ -20,7 +20,7 @@
 
 
 ## Bug Fixes
-* [List of Bugs]
+* [List of Bugs](https://github.com/WSU-4110/Roomiez/wiki/Bug-Fixes---Working-List)
 
 ## Gantt Chart
 * [Gantt Chart](https://drive.google.com/file/d/128LrWe33VTZ-WPZ24d9tPXWMS_l_ko8G/view?usp=sharing)
