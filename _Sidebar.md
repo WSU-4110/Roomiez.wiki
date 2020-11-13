@@ -4,6 +4,7 @@
 ## Sprint Plans
 * [Sprint 1 Plan](https://github.com/WSU-4110/Roomiez/wiki/Sprint-1-Meeting)
 * [Sprint 2 Plan](https://github.com/WSU-4110/Roomiez/wiki/Sprint-2-Plan)
+* [Sprint 3 Plan]
 
 ## Sprint Retrospectives
 * [Sprint 1 Retro](https://github.com/WSU-4110/Roomiez/wiki/Sprint-Retrospective-1:-Meeting-10.16.20)
