@@ -17,7 +17,7 @@
 * [10/12](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-10-12-2020)
 * [10/27](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-10-27-2020)
 * [11/10](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-11-10-2020)
-
+* [11/17](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-11-17-2020)
 
 ## Bug Fixes
 * [List of Bugs](https://github.com/WSU-4110/Roomiez/wiki/Bug-Fixes---Working-List)
