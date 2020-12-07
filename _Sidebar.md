@@ -9,7 +9,7 @@
 ## Sprint Retrospectives
 * [Sprint 1 Retro](https://github.com/WSU-4110/Roomiez/wiki/Sprint-Retrospective-1:-Meeting-10.16.20)
 * [Sprint 2 Retro](https://github.com/WSU-4110/Roomiez/wiki/Sprint-Retrospective-2:-Meeting-11.12.20)
-* [Sprint 3 Retro]
+* [Sprint 3 Retro](https://github.com/WSU-4110/Roomiez/wiki/Sprint-Retrospective-3:-Meeting-12.2.20)
 
 ## Meeting Minutes
 * [9/27](https://github.com/WSU-4110/Roomiez/wiki/Meeting-Minutes-9-27-2020)
