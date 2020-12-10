@@ -10,4 +10,4 @@ Written by:
 Written with:
 * Java with InteliJ Idea
 * Springboot Framework
-* MySql Database
+* PostgreSQL Database
